@@ -1,0 +1,79 @@
+═══════════════════════════════════════════════════════════════
+    🚀 QUICK START - US VISA SLOT MONITOR (Browser Version)
+═══════════════════════════════════════════════════════════════
+
+📍 All files are in: D:\visa_monitor\
+
+✅ YOUR LOGIN IS ALREADY CONFIGURED!
+   Username: goutham2547
+   Password: Tulip@333
+
+═══════════════════════════════════════════════════════════════
+
+⚡ 3 STEPS TO START:
+═══════════════════════════════════════════════════════════════
+
+1️⃣  INSTALL
+    Double-click: setup_browser.bat
+    (Installs Python packages + ChromeDriver)
+
+2️⃣  CONFIGURE EMAIL
+    - Get Gmail App Password: 
+      https://myaccount.google.com/apppasswords
+    - Edit config.json → Update 3 email fields
+    - Save
+
+3️⃣  RUN
+    Double-click: run_browser.bat
+    - Browser opens
+    - You login + solve CAPTCHA
+    - Script monitors automatically!
+
+═══════════════════════════════════════════════════════════════
+
+📧 EMAIL SETUP (Step 2 Details):
+
+Open config.json in Notepad and change:
+
+  "sender_email": "your_email@gmail.com"
+                  ↓
+  "sender_email": "youremail@gmail.com"
+
+  "sender_password": "your_app_password_here"
+                     ↓  
+  "sender_password": "abcdefghijklmnop"  ← 16-char App Password
+
+  "recipient_email": "recipient@gmail.com"
+                     ↓
+  "recipient_email": "youremail@gmail.com"
+
+═══════════════════════════════════════════════════════════════
+
+🎯 WHAT HAPPENS:
+
+✓ Browser window opens
+✓ Website loads → YOU login manually
+✓ YOU solve CAPTCHA
+✓ YOU click login
+✓ Script detects login success
+✓ Script checks all posts every 20 seconds
+✓ You get email when slots found!
+
+═══════════════════════════════════════════════════════════════
+
+⚠️  KEEP OPEN:
+   • Don't close browser
+   • Don't close command prompt
+   • Can minimize both
+   • Keep laptop on
+   • Stay connected to internet
+
+═══════════════════════════════════════════════════════════════
+
+🛑 TO STOP: Press Ctrl+C
+
+═══════════════════════════════════════════════════════════════
+
+Need detailed instructions? Open: SETUP_BROWSER.txt
+
+═══════════════════════════════════════════════════════════════

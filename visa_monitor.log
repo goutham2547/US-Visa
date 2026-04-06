@@ -1,0 +1,46 @@
+2025-12-03 13:04:27,942 - INFO - Starting visa slot monitor...
+2025-12-03 13:04:27,942 - INFO - Check interval: 20 seconds
+2025-12-03 13:04:27,942 - INFO - 
+==================================================
+2025-12-03 13:04:27,942 - INFO - Check iteration #1 - 2025-12-03 13:04:27.942879
+2025-12-03 13:04:27,942 - INFO - ==================================================
+2025-12-03 13:04:28,256 - ERROR - Error fetching OFC posts: 403 Client Error: Forbidden for url: https://www.usvisascheduling.com/en-US/ofc-schedule/
+2025-12-03 13:04:28,257 - WARNING - No OFC posts found. Will retry...
+2025-12-03 13:04:48,257 - INFO - 
+==================================================
+2025-12-03 13:04:48,258 - INFO - Check iteration #2 - 2025-12-03 13:04:48.258155
+2025-12-03 13:04:48,260 - INFO - ==================================================
+2025-12-03 13:04:48,290 - ERROR - Error fetching OFC posts: 403 Client Error: Forbidden for url: https://www.usvisascheduling.com/en-US/ofc-schedule/
+2025-12-03 13:04:48,291 - WARNING - No OFC posts found. Will retry...
+2025-12-03 13:05:08,291 - INFO - 
+==================================================
+2025-12-03 13:05:08,292 - INFO - Check iteration #3 - 2025-12-03 13:05:08.292257
+2025-12-03 13:05:08,292 - INFO - ==================================================
+2025-12-03 13:05:08,328 - ERROR - Error fetching OFC posts: 403 Client Error: Forbidden for url: https://www.usvisascheduling.com/en-US/ofc-schedule/
+2025-12-03 13:05:08,329 - WARNING - No OFC posts found. Will retry...
+2025-12-03 13:05:28,329 - INFO - 
+==================================================
+2025-12-03 13:05:28,330 - INFO - Check iteration #4 - 2025-12-03 13:05:28.330296
+2025-12-03 13:05:28,330 - INFO - ==================================================
+2025-12-03 13:05:28,365 - ERROR - Error fetching OFC posts: 403 Client Error: Forbidden for url: https://www.usvisascheduling.com/en-US/ofc-schedule/
+2025-12-03 13:05:28,365 - WARNING - No OFC posts found. Will retry...
+2025-12-03 13:05:48,367 - INFO - 
+==================================================
+2025-12-03 13:05:48,368 - INFO - Check iteration #5 - 2025-12-03 13:05:48.368241
+2025-12-03 13:05:48,368 - INFO - ==================================================
+2025-12-03 13:05:48,399 - ERROR - Error fetching OFC posts: 403 Client Error: Forbidden for url: https://www.usvisascheduling.com/en-US/ofc-schedule/
+2025-12-03 13:05:48,399 - WARNING - No OFC posts found. Will retry...
+2025-12-03 13:06:08,400 - INFO - 
+==================================================
+2025-12-03 13:06:08,400 - INFO - Check iteration #6 - 2025-12-03 13:06:08.400912
+2025-12-03 13:06:08,401 - INFO - ==================================================
+2025-12-03 13:06:08,500 - ERROR - Error fetching OFC posts: 403 Client Error: Forbidden for url: https://www.usvisascheduling.com/en-US/ofc-schedule/
+2025-12-03 13:06:08,500 - WARNING - No OFC posts found. Will retry...
+2025-12-03 13:06:24,236 - INFO - 
+Monitoring stopped by user
+2025-12-03 13:30:39,796 - INFO - Chrome driver initialized successfully
+2025-12-03 13:30:39,796 - INFO - Opening login page...
+2025-12-03 13:33:20,786 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)': /session/5401af670a16db2698990f560aa02039
+2025-12-03 13:33:24,890 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001AD568F8550>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/5401af670a16db2698990f560aa02039
+2025-12-03 13:33:28,988 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001AD568F8690>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/5401af670a16db2698990f560aa02039
+2025-12-03 13:33:33,047 - INFO - Browser closed

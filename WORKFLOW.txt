@@ -1,0 +1,111 @@
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                                                                               ║
+║                     US VISA SLOT MONITOR - WORKFLOW                           ║
+║                                                                               ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+
+    ┌─────────────────────────────────────────────────────────────────┐
+    │  STEP 1: You run the script (run_browser.bat)                   │
+    └─────────────────────────────────────────────────────────────────┘
+                                    │
+                                    ▼
+    ┌─────────────────────────────────────────────────────────────────┐
+    │  STEP 2: Chrome browser opens automatically                      │
+    │  📱 You see the visa scheduling login page                       │
+    └─────────────────────────────────────────────────────────────────┘
+                                    │
+                                    ▼
+    ┌─────────────────────────────────────────────────────────────────┐
+    │  STEP 3: YOU LOGIN MANUALLY                                      │
+    │  ✏️  Enter username: goutham2547                                 │
+    │  ✏️  Enter password: Tulip@333                                   │
+    │  🤖 Solve CAPTCHA                                                │
+    │  🖱️  Click Login                                                 │
+    └─────────────────────────────────────────────────────────────────┘
+                                    │
+                                    ▼
+    ┌─────────────────────────────────────────────────────────────────┐
+    │  STEP 4: Script detects successful login                         │
+    │  ✅ "LOGIN SUCCESSFUL!" message appears                          │
+    └─────────────────────────────────────────────────────────────────┘
+                                    │
+                                    ▼
+    ┌─────────────────────────────────────────────────────────────────┐
+    │  STEP 5: Automated monitoring starts                             │
+    │  🔄 Checks all OFC posts every 20 seconds                        │
+    │  📊 Shows progress: [1/15] Checking: Mumbai...                   │
+    └─────────────────────────────────────────────────────────────────┘
+                                    │
+                    ┌───────────────┴───────────────┐
+                    │                               │
+                    ▼                               ▼
+    ┌──────────────────────────┐    ┌──────────────────────────┐
+    │  NO SLOTS FOUND          │    │  ✅ SLOTS FOUND!         │
+    │  ⏱️  Wait 20 seconds     │    │  📧 Email sent to you!   │
+    │  🔄 Check again          │    │  🎯 Book immediately!    │
+    └──────────────────────────┘    └──────────────────────────┘
+                    │                               │
+                    └───────────────┬───────────────┘
+                                    │
+                                    ▼
+                        ┌───────────────────────┐
+                        │  Continue monitoring   │
+                        │  (Press Ctrl+C to stop)│
+                        └───────────────────────┘
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+TIMELINE EXAMPLE:
+
+00:00 - You double-click run_browser.bat
+00:03 - Browser opens, showing login page
+00:05 - You enter credentials and solve CAPTCHA
+00:10 - You click login
+00:12 - Script detects login success ✅
+00:13 - First check starts: [1/15] Checking Mumbai...
+00:15 - First check complete: No slots found
+00:35 - Second check starts (20 seconds later)
+00:37 - Second check complete: No slots found
+...continues every 20 seconds...
+05:23 - Check #17: ✅ SLOTS FOUND at Hyderabad!
+05:24 - 📧 Email sent to your inbox!
+        You get notification with direct link!
+
+═══════════════════════════════════════════════════════════════════════════════
+
+YOUR ROLE vs SCRIPT'S ROLE:
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│  YOU DO (One time, manual):                                                 │
+│  • Run the script                                                           │
+│  • Login to website                                                         │
+│  • Solve CAPTCHA                                                            │
+│  • Click submit                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│  SCRIPT DOES (Automated, continuous):                                       │
+│  • Navigate to all OFC posts                                                │
+│  • Check each location for available slots                                  │
+│  • Repeat every 20 seconds                                                  │
+│  • Send email notification when slots found                                 │
+│  • Keep monitoring 24/7                                                     │
+│  • Log all activity                                                         │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+
+BENEFITS:
+
+✅ No need to manually check website repeatedly
+✅ Never miss available slots (checks every 20 seconds)
+✅ Instant email notification with direct link
+✅ Handles CAPTCHA (you solve it once)
+✅ Maintains login session automatically
+✅ Checks ALL OFC posts (not just one)
+✅ Works 24/7 as long as laptop is on
+
+═══════════════════════════════════════════════════════════════════════════════

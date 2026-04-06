@@ -1,0 +1,172 @@
+╔════════════════════════════════════════════════════════════╗
+║                                                            ║
+║        US VISA SLOT MONITOR - INSTALLATION STEPS           ║
+║                                                            ║
+╚════════════════════════════════════════════════════════════╝
+
+📍 Location: D:\visa_monitor\
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 1: INSTALL PYTHON PACKAGES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Option A (Easy): Double-click "setup.bat"
+
+Option B (Manual):
+  1. Press Windows Key + R
+  2. Type: cmd
+  3. Press Enter
+  4. Type: cd D:\visa_monitor
+  5. Type: pip install requests beautifulsoup4 lxml
+  6. Press Enter
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 2: SETUP GMAIL APP PASSWORD
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚠️  IMPORTANT: Do NOT use your regular Gmail password!
+
+  1. Go to: https://myaccount.google.com/apppasswords
+  
+  2. Sign in to your Google account
+  
+  3. If you see "You can't create an App Password", you need to:
+     - Enable 2-Step Verification first
+     - Go to: https://myaccount.google.com/security
+     - Find "2-Step Verification" and turn it ON
+     - Then go back to the App Passwords link above
+  
+  4. Under "Select app", choose "Mail"
+  
+  5. Under "Select device", choose "Windows Computer"
+  
+  6. Click "Generate"
+  
+  7. You'll see a 16-character password like: "abcd efgh ijkl mnop"
+  
+  8. COPY this password (you'll need it in Step 3)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 3: EDIT CONFIG.JSON
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  1. Right-click "config.json"
+  
+  2. Select "Open with" → "Notepad"
+  
+  3. Replace these 3 values:
+  
+     "sender_email": "your_email@gmail.com"
+     Change to: Your actual Gmail address
+     
+     "sender_password": "your_app_password_here"
+     Change to: The 16-character password from Step 2
+                (Remove spaces: abcdefghijklmnop)
+     
+     "recipient_email": "recipient@gmail.com"  
+     Change to: Email where you want notifications
+                (Can be the same as sender_email)
+  
+  4. Save the file (Ctrl+S)
+  
+  5. Close Notepad
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 4: TEST EMAIL (RECOMMENDED)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Before running the full monitor, test your email setup:
+
+  1. Open Command Prompt in D:\visa_monitor\
+  
+  2. Type: python test_email.py
+  
+  3. Press Enter
+  
+  4. If successful, check your email for a test message
+  
+  5. If you get errors, read the error message carefully
+     (Common issue: using regular password instead of App Password)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 5: RUN THE MONITOR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Option A (Easy): Double-click "run.bat"
+
+Option B (Manual):
+  1. Open Command Prompt
+  2. Type: cd D:\visa_monitor
+  3. Type: python visa_slot_monitor.py
+  4. Press Enter
+
+The monitor will:
+  ✓ Check all OFC posts every 20 seconds
+  ✓ Display real-time status in the window
+  ✓ Send you an email when slots are found
+  ✓ Keep running until you press Ctrl+C
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚠️  IMPORTANT NOTES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  • Keep your laptop ON and connected to internet
+  • Don't close the Command Prompt window
+  • Don't put laptop to sleep
+  • You can minimize the window, but don't close it
+  • Press Ctrl+C to stop the monitor
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📁 FILES IN THIS FOLDER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  visa_slot_monitor.py  - Main monitoring script
+  config.json          - Your email settings (EDIT THIS!)
+  test_email.py        - Test your email setup
+  setup.bat            - Install dependencies
+  run.bat              - Start the monitor
+  requirements.txt     - Python packages list
+  README.md            - Detailed documentation
+  SETUP.txt            - This file
+  visa_monitor.log     - Activity log (auto-created)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🆘 TROUBLESHOOTING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Problem: "Authentication failed"
+Solution: You're using your regular password. Use App Password!
+
+Problem: "No module named 'requests'"
+Solution: Run setup.bat or: pip install requests beautifulsoup4 lxml
+
+Problem: Email not received
+Solution: Check spam folder, verify recipient_email is correct
+
+Problem: Script crashes
+Solution: Check visa_monitor.log for error details
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ CHECKLIST
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  [ ] Python packages installed (setup.bat)
+  [ ] Gmail App Password generated
+  [ ] config.json edited with your email
+  [ ] Test email sent successfully (test_email.py)
+  [ ] Monitor running (run.bat or python visa_slot_monitor.py)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Good luck with your visa appointment! 🎯
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

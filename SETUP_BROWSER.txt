@@ -1,0 +1,176 @@
+╔════════════════════════════════════════════════════════════╗
+║                                                            ║
+║   US VISA MONITOR - BROWSER AUTOMATION VERSION             ║
+║   (Handles Login + CAPTCHA)                                ║
+║                                                            ║
+╚════════════════════════════════════════════════════════════╝
+
+📍 Location: D:\visa_monitor\
+
+🎯 HOW IT WORKS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. Script opens a Chrome browser window
+2. YOU login manually and solve the CAPTCHA
+3. Script detects successful login
+4. Script automatically checks all OFC posts every 20 seconds
+5. You receive email when slots are found!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 1: INSTALL CHROME BROWSER (if not already installed)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Download from: https://www.google.com/chrome/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 2: INSTALL PYTHON PACKAGES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Double-click: setup_browser.bat
+
+OR manually run:
+  pip install selenium webdriver-manager requests beautifulsoup4
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 3: CONFIGURE EMAIL NOTIFICATIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ Your login credentials are already saved in config.json
+
+Now you need to setup email notifications:
+
+1. Get Gmail App Password:
+   - Go to: https://myaccount.google.com/apppasswords
+   - Enable 2-Step Verification if needed
+   - Generate an App Password for "Mail"
+   - Copy the 16-character password
+
+2. Edit config.json:
+   - Right-click config.json → Open with Notepad
+   - Update these 3 fields:
+   
+     "sender_email": "YOUR_GMAIL@gmail.com"
+     "sender_password": "your_app_password_here"  
+     "recipient_email": "WHERE_TO_SEND@gmail.com"
+   
+   - Save and close
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 4: RUN THE MONITOR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Double-click: run_browser.bat
+
+OR manually run:
+  python visa_slot_monitor_browser.py
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+WHAT HAPPENS NEXT:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Chrome browser opens automatically
+
+2. YOU NEED TO:
+   ✓ Enter username: goutham2547
+   ✓ Enter password: Tulip@333
+   ✓ Solve the CAPTCHA
+   ✓ Click Login
+
+3. Script detects successful login (within 5 minutes)
+
+4. Script takes over and starts monitoring:
+   ✓ Checks all OFC posts every 20 seconds
+   ✓ Shows progress in the window
+   ✓ Sends email when slots found
+   ✓ Logs everything to visa_monitor.log
+
+5. Keep the browser window open!
+   ✓ Don't close the browser
+   ✓ Don't close the command prompt
+   ✓ You can minimize both
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TO STOP THE MONITOR:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Press Ctrl+C in the command prompt window
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FILES IN THIS FOLDER:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+visa_slot_monitor_browser.py  ← Main script (NEW VERSION!)
+config.json                    ← Your settings (edit email only)
+setup_browser.bat              ← Install dependencies
+run_browser.bat                ← Start monitoring
+SETUP_BROWSER.txt              ← This file
+
+Old files (not needed for browser version):
+  visa_slot_monitor.py         ← Old version without login
+  setup.bat                    ← Old setup
+  run.bat                      ← Old run script
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TROUBLESHOOTING:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Problem: "ChromeDriver not found"
+Solution: Run setup_browser.bat again
+          Or install manually: pip install webdriver-manager
+
+Problem: Browser doesn't open
+Solution: Make sure Chrome is installed
+          Download: https://www.google.com/chrome/
+
+Problem: "Login timeout"
+Solution: You have 5 minutes to login and solve CAPTCHA
+          If you need more time, run the script again
+
+Problem: Email authentication failed
+Solution: Use Gmail App Password, not regular password
+          Get it at: https://myaccount.google.com/apppasswords
+
+Problem: Script crashes after login
+Solution: Check visa_monitor.log for details
+          Website structure may have changed
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+IMPORTANT NOTES:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚠️  Keep your laptop on and connected to internet
+⚠️  Don't close the browser window (minimize is OK)
+⚠️  Don't close the command prompt (minimize is OK)
+⚠️  Don't put laptop to sleep
+⚠️  The script needs continuous internet connection
+⚠️  You get one email per location per day (prevents spam)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+QUICK START CHECKLIST:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[ ] Chrome browser installed
+[ ] Double-clicked setup_browser.bat
+[ ] Got Gmail App Password
+[ ] Edited email settings in config.json
+[ ] Double-clicked run_browser.bat
+[ ] Logged in and solved CAPTCHA in browser
+[ ] Monitoring is running!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 Good luck with your visa appointment!
+
+Your credentials are secure and stored only on your laptop.
+The script will login automatically using the browser.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
